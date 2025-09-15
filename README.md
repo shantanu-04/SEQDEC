@@ -39,7 +39,7 @@ The pipeline consists of two main parts:
 
 ---
 
-## 🔍 Why These Components?  
+## Why These Components?  
 
 - **Autoencoder**  
   - Wireless channels distort signals in complex ways.  
